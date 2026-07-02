@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background-image: url('L.gif');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+header {
+    background-color: #351567;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+.bienvenida {
+    max-width: 1000px;
+    margin: 30px auto 0;
+    padding: 20px 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,.1);
+}
+
+.bienvenida h3 {
+    color: #351567;
+    margin-bottom: 10px;
+}
+
+.bienvenida p {
+    color: #64748b;
+}
+
+.dashboard {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 50px;
+}
+
+.card {
+    width: 300px;
+    background: white;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 3px 10px rgba(0,0,0,.1);
+    text-align: center;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+}
+
+.card p {
+    margin-bottom: 25px;
+    color: #555;
+}
+
+.contenedor-listado {
+    max-width: 1000px;
+    margin: 30px auto 0;
+    padding: 20px 30px;
+    background-color: white;
+}
+
+.card-listado {
+    max-width: 1000px;
+    margin: 30px auto 0;
+    padding: 20px 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,.1);
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #560c8e;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background-color: #590793;
+}
+
+footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.tabla-libros {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden; /* Para que los bordes redondeados funcionen */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.tabla-libros thead tr {
+    background-color: #351567; /* El color azul oscuro del panel */
+    color: #ffffff;
+    text-align: left;
+    font-weight: bold;
+}
+
+.tabla-libros th, 
+.tabla-libros td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.label {
+    display: block; /* Hace que el label ocupe toda la línea y mande el input abajo */
+    font-weight: 700;
+    color: #351567; /* El mismo azul oscuro de tu barra superior */
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Borrar Libro</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Borrar Libros</h1>
+        <h2>Librería Universal</h2>
+    </header>
+
+    <section class="bienvenida">
+        <h3>Eliminar del Catálogo</h3>
+        <p>Ingresa el ID del libro que deseas eliminar permanentemente del sistema.</p>
+    </section>
+
+    <main class="card-listado">
+        <form id="formaBorrar">
+            <div class="contenedor-listado">
+                <label for="idBorrar" class="label">ID del Libro a Eliminar</label>
+                <input type="number" id="idBorrar" placeholder="Ej: 2" required style="width: 100%; padding: 10px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 5px;">
+            </div>
+
+            <div class="card" style="margin: 0 auto;">
+                <button type="submit" class="btn" style="background-color: #dc2626;">Eliminar Libro</button>
+                <br><br>
+                <a href="index.html" class="btn" style="background-color: #64748b;">Volver al Dashboard</a>
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        <p>Sistema de Gestión Bibliográfica v1.0</p>
+        <p>Panel de administración interno - Librería Universal © 2026</p>
+    </footer>
+
+    <script src="jss/delete.js"></script>
+</body>
+</html>

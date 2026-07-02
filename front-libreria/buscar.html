@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar Libro</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Buscar Libro</h1>
+        <h2>Librería Universal</h2>
+    </header>
+
+    <section class="bienvenida">
+        <h3>Búsqueda por ID</h3>
+        <p>Introduce el ID único del libro para ver sus detalles en el sistema.</p>
+    </section>
+
+    <main class="card-listado">
+        <form id="formaBuscar">
+            <div class="contenedor-listado">
+                <label for="idBuscar" class="label">ID del Libro</label>
+                <input type="number" id="idBuscar" placeholder="Ej: 1" required style="width: 100%; padding: 10px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 5px;">
+                
+                <button type="submit" class="btn">Buscar</button>
+            </div>
+        </form>
+
+        <div class="contenedor-listado">
+            <table class="tabla-libros">
+                <thead>
+                    <tr>
+                        <th>Id</th>
+                        <th>Título</th>
+                        <th>Autor</th>
+                        <th>Precio</th>
+                    </tr>
+                </thead>
+                <tbody id="resultadoTabla">
+                    <!-- Aquí aparecerá el libro encontrado -->
+                </tbody>
+            </table>
+        </div>
+
+        <div class="card" style="margin: 20px auto;">
+            <a href="index.html" class="btn" style="background-color: #64748b;">Volver al Dashboard</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>Sistema de Gestión Bibliográfica v1.0</p>
+        <p>Panel de administración interno - Librería Universal © 2026</p>
+    </footer>
+
+    <script src="jss/find.js"></script>
+</body>
+</html>
